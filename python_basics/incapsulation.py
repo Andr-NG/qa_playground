@@ -42,5 +42,5 @@ class UserProperty:
 
 
 user = UserProperty("Ivan")
-user.name("Jack")
+user.name = "Jack"
 print(user.name)

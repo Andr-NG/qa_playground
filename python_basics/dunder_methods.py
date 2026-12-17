@@ -28,7 +28,6 @@ class Book:
         Called by len().
         """
         return self.pages
-
     def __eq__(self, other):
         """
         Compares two Book objects for equality.
@@ -50,11 +49,12 @@ class Book:
 my_book = Book("My Book", "Me", 200)
 friends_book = Book("His Book", "Friend", 150)
 
-# print(my_book)  # __str()__ used
+print(my_book)  # __str()__ used
 # print(repr(my_book))  # __repr()__ used by calling repr()
 # print(len(my_book))
 # print(my_book == friends_book)
 
 
-more_book = Book.create_book("More Book, Title, 100")
-print(more_book.__dict__)
+# more_book = Book.create_book("More Book, Title, 100")
+# print(more_book.__dict__)
+

@@ -1,4 +1,5 @@
 from typing import Callable
+
 import pytest
 
 
@@ -6,9 +7,10 @@ import pytest
 def factory_fixture() -> Callable[..., dict]:
     def user_factory(count) -> dict:
         temp = {}
-        for id in range(1, count+1):
+        for id in range(1, count + 1):
             temp[id] = f"User{id}"
         return temp
+
     return user_factory
 
 

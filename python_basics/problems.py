@@ -41,7 +41,7 @@ def top_words(string: str):
 
 # Check balance of parenthesis
 def is_valid(string: str):
-
+    # ()()
     stack = []
     mapping = {")": "(", "}": "{", "]": "["}
 
